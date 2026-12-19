@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-do list — Malek Toukebri</title>
+  <meta name="description" content="Liste de tâches : ajout, filtre, modification et sauvegarde dans le navigateur.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <p class="surtitre">Application</p>
+    <h1>To-do list</h1>
+  </header>
+
+  <main>
+    <form id="formulaire-tache">
+      <label for="champ-tache">Nouvelle tâche</label>
+      <div class="ligne-ajout">
+        <input type="text" id="champ-tache" name="tache" maxlength="120" autocomplete="off">
+        <button type="submit">Ajouter</button>
+      </div>
+    </form>
+    <p id="message-erreur" role="alert"></p>
+    <p id="compteur" aria-live="polite"></p>
+
+    <div class="filtres" role="group" aria-label="Filtrer les tâches">
+      <button type="button" data-filtre="toutes" aria-pressed="true">Toutes</button>
+      <button type="button" data-filtre="actives" aria-pressed="false">Actives</button>
+      <button type="button" data-filtre="terminees" aria-pressed="false">Terminées</button>
+    </div>
+
+    <ul id="liste-taches"></ul>
+    <p id="liste-vide" hidden>Aucune tâche pour ce filtre.</p>
+  </main>
+
+  <footer class="pied">
+    <p>Les tâches restent dans ce navigateur (localStorage).</p>
+    <p><a href="../index.html">Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

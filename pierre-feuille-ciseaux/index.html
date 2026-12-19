@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre, feuille, ciseaux — Malek Toukebri</title>
+  <meta name="description" content="Jeu pierre feuille ciseaux contre l'ordinateur, premier à 5 points.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <p class="surtitre">Jeu</p>
+    <h1>Pierre, feuille, ciseaux</h1>
+    <p>Premier à 5 points. L'égalité ne donne pas de point.</p>
+  </header>
+
+  <main>
+    <section class="scores" aria-label="Scores">
+      <p>Vous : <strong id="score-joueur">0</strong></p>
+      <p>Ordinateur : <strong id="score-ordinateur">0</strong></p>
+    </section>
+
+    <section aria-labelledby="titre-choix">
+      <h2 id="titre-choix">Votre choix</h2>
+      <div class="choix" id="zone-choix">
+        <button type="button" data-choix="pierre">Pierre</button>
+        <button type="button" data-choix="feuille">Feuille</button>
+        <button type="button" data-choix="ciseaux">Ciseaux</button>
+      </div>
+    </section>
+
+    <p id="detail-manche" aria-live="polite">Choisissez une main pour commencer.</p>
+    <p id="message-partie" aria-live="polite"></p>
+
+    <button type="button" id="bouton-reinitialiser">Réinitialiser</button>
+
+    <section aria-labelledby="titre-historique">
+      <h2 id="titre-historique">Historique</h2>
+      <ol id="historique"></ol>
+      <p id="historique-vide">Aucune manche pour l'instant.</p>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><a href="../index.html">Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

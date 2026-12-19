@@ -1,0 +1,165 @@
+/* Convertisseur. La colonne des unités passe sur une ligne sur grand écran. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #142033;
+  background: #e7eef2;
+  line-height: 1.5;
+}
+
+.entete,
+main,
+.pied {
+  width: min(40rem, calc(100% - 2rem));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.entete {
+  padding: 2.2rem 0 0.4rem;
+}
+
+.surtitre {
+  margin: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #0f4c5c;
+}
+
+h1 {
+  margin: 0.2rem 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.4rem;
+}
+
+main {
+  flex: 1;
+}
+
+form {
+  background: #f8fbfc;
+  border: 1px solid #c9d7df;
+  border-radius: 0.9rem;
+  padding: 1.1rem;
+  margin: 1rem 0;
+}
+
+fieldset {
+  border: 1px solid #c9d7df;
+  border-radius: 0.6rem;
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.9rem 0.9rem;
+}
+
+legend {
+  padding: 0 0.3rem;
+  font-weight: 600;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.2rem;
+}
+
+.categories div {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+label {
+  font-weight: 600;
+}
+
+input[type="text"],
+select {
+  font: inherit;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #b7c6cf;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: inherit;
+}
+
+.unites {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.7rem;
+  margin-top: 0.9rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #0f4c5c;
+  color: #f8fbfc;
+  padding: 0.6rem 0.9rem;
+}
+
+button:hover {
+  background: #0b3944;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #c4522a;
+  outline-offset: 2px;
+}
+
+#message-erreur {
+  min-height: 1.3rem;
+  margin: 0.9rem 0 0;
+  color: #9f1239;
+}
+
+#resultat {
+  margin: 0.4rem 0 0;
+  padding: 0.8rem 0.9rem;
+  background: #e5f0ea;
+  border-radius: 0.55rem;
+  font-size: 1.15rem;
+}
+
+.pied {
+  padding-bottom: 1.5rem;
+  color: #334155;
+  font-size: 0.92rem;
+}
+
+.pied a {
+  color: #0f4c5c;
+}
+
+@media (max-width: 640px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .unites {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Jardin de la Manouba — Restaurant</title>
+  <meta name="description" content="Site vitrine du Jardin de la Manouba : carte, histoire et réservation.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="marque" href="#accueil">Le Jardin de la Manouba</a>
+    <button type="button" id="bouton-menu" aria-expanded="false" aria-controls="navigation">
+      <span class="barre-menu"></span>
+      <span class="barre-menu"></span>
+      <span class="barre-menu"></span>
+      <span id="texte-menu" class="texte-cache">Ouvrir le menu</span>
+    </button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <p class="surtitre">Cuisine tunisienne</p>
+      <h1>Le Jardin de la Manouba</h1>
+      <p class="chapeau">
+        Une table imaginaire pour ce TP : semoule, huile d'olive et plats
+        de saison, servis à La Manouba.
+      </p>
+      <a class="bouton" href="#carte">Voir la carte</a>
+    </section>
+
+    <section id="carte" aria-labelledby="titre-carte">
+      <h2 id="titre-carte">La carte</h2>
+      <p>Les dessins sont des placeholders. Vous pouvez les remplacer par vos photos.</p>
+      <div class="grille-plats">
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/brik.svg" alt="Brik à l'œuf pliée en triangle" width="320" height="220">
+          </div>
+          <h3>Brik à l'œuf</h3>
+          <p>Feuille de brick, œuf, thon et persil.</p>
+          <p class="prix">8 DT</p>
+        </article>
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/salade.svg" alt="Salade méchouia de poivrons grillés" width="320" height="220">
+          </div>
+          <h3>Salade méchouia</h3>
+          <p>Poivrons grillés, tomates, ail et huile d'olive.</p>
+          <p class="prix">7 DT</p>
+        </article>
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/couscous.svg" alt="Assiette de couscous aux légumes" width="320" height="220">
+          </div>
+          <h3>Couscous de saison</h3>
+          <p>Semoule, légumes du marché et pois chiches.</p>
+          <p class="prix">18 DT</p>
+        </article>
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/ojja.svg" alt="Poêlée d'ojja aux merguez" width="320" height="220">
+          </div>
+          <h3>Ojja merguez</h3>
+          <p>Œufs, merguez et sauce tomate pimentée.</p>
+          <p class="prix">16 DT</p>
+        </article>
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/makroudh.svg" alt="Makroudh aux dattes" width="320" height="220">
+          </div>
+          <h3>Makroudh</h3>
+          <p>Semoule, dattes et miel.</p>
+          <p class="prix">6 DT</p>
+        </article>
+        <article class="plat">
+          <div class="cadre-photo">
+            <img src="images/the.svg" alt="Verre de thé à la menthe" width="320" height="220">
+          </div>
+          <h3>Thé à la menthe</h3>
+          <p>Thé vert, menthe fraîche et pignons.</p>
+          <p class="prix">3,5 DT</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="a-propos" aria-labelledby="titre-propos">
+      <h2 id="titre-propos">À propos</h2>
+      <article>
+        <p>
+          Le Jardin de la Manouba est un restaurant inventé pour le cours.
+          L'idée : une salle qui ouvre sur un petit jardin, une carte courte,
+          et des produits achetés le matin au marché.
+        </p>
+        <p>
+          En salle, on sert le midi et le soir. Le lundi, la cuisine est fermée.
+        </p>
+      </article>
+    </section>
+
+    <section id="reservation" aria-labelledby="titre-reservation">
+      <h2 id="titre-reservation">Réservation</h2>
+      <p>La demande est vérifiée dans la page. Elle n'est pas envoyée à un serveur.</p>
+      <form id="formulaire-reservation" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+        <div class="champ">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="champ">
+          <label for="personnes">Nombre de personnes</label>
+          <input type="number" id="personnes" name="personnes" min="1" max="12" value="2" required>
+        </div>
+        <button type="submit">Demander une table</button>
+        <p id="message-formulaire" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div>
+      <h2>Horaires</h2>
+      <p>Mardi – dimanche : 12h–15h et 19h–23h</p>
+      <p>Lundi : fermé</p>
+    </div>
+    <div>
+      <h2>Coordonnées</h2>
+      <p>Avenue de la République, La Manouba</p>
+      <p><a href="tel:+21671000000">+216 71 000 000</a></p>
+      <p><a href="mailto:contact@exemple.tn">contact@exemple.tn</a></p>
+    </div>
+    <p class="mention">Projet pédagogique — restaurant imaginaire. <a href="../index.html">Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

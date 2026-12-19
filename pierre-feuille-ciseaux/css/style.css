@@ -1,0 +1,207 @@
+/* Jeu. La classe .anime est remise par le JS pour rejouer l'apparition du résultat. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1e1b4b;
+  background: #efeaf8;
+  line-height: 1.5;
+}
+
+.entete,
+main,
+.pied {
+  width: min(40rem, calc(100% - 2rem));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.entete {
+  padding: 2rem 0 0.4rem;
+}
+
+.surtitre {
+  margin: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #6d28d9;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  margin: 0.2rem 0 0.3rem;
+  font-size: 2.3rem;
+}
+
+h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.25rem;
+}
+
+.entete p {
+  margin: 0;
+}
+
+main {
+  flex: 1;
+}
+
+.scores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin: 1.2rem 0;
+}
+
+.scores p {
+  margin: 0;
+  padding: 0.8rem 1rem;
+  background: #fff;
+  border-radius: 0.7rem;
+  border: 1px solid #ddd6fe;
+}
+
+.scores strong {
+  font-size: 1.6rem;
+}
+
+.choix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #c4b5fd;
+  background: #fff;
+  color: #1e1b4b;
+  border-radius: 0.7rem;
+  padding: 0.9rem 0.5rem;
+}
+
+.choix button {
+  font-size: 1.05rem;
+  min-height: 3.4rem;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.choix button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  background: #f5f3ff;
+}
+
+.choix button.choisi {
+  background: #5b21b6;
+  color: #f5f3ff;
+  border-color: #5b21b6;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+button:focus-visible {
+  outline: 3px solid #6d28d9;
+  outline-offset: 2px;
+}
+
+#detail-manche {
+  min-height: 1.5rem;
+  margin: 1rem 0 0.3rem;
+  font-size: 1.05rem;
+}
+
+#detail-manche.anime {
+  animation: apparition 0.35s ease;
+}
+
+#message-partie {
+  min-height: 1.4rem;
+  margin: 0 0 1rem;
+  font-weight: 700;
+}
+
+#message-partie.gagne {
+  color: #166534;
+}
+
+#message-partie.perdu {
+  color: #9f1239;
+}
+
+#bouton-reinitialiser {
+  background: #1e1b4b;
+  color: #f5f3ff;
+  border-color: #1e1b4b;
+  padding: 0.55rem 1rem;
+}
+
+#historique {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+#historique li {
+  margin-bottom: 0.3rem;
+}
+
+#historique-vide {
+  margin: 0;
+  color: #4c1d95;
+}
+
+.pied {
+  padding: 1rem 0 1.6rem;
+}
+
+.pied a {
+  color: #5b21b6;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 560px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .choix {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choix button {
+    transition: none;
+  }
+
+  #detail-manche.anime {
+    animation: none;
+  }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur — Malek Toukebri</title>
+  <meta name="description" content="Convertisseur de longueur, de masse et de température.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <p class="surtitre">Outil</p>
+    <h1>Convertisseur</h1>
+  </header>
+
+  <main>
+    <form id="formulaire-conversion">
+      <fieldset>
+        <legend>Catégorie</legend>
+        <div class="categories">
+          <div>
+            <input type="radio" id="cat-longueur" name="categorie" value="longueur" checked>
+            <label for="cat-longueur">Longueur</label>
+          </div>
+          <div>
+            <input type="radio" id="cat-masse" name="categorie" value="masse">
+            <label for="cat-masse">Masse</label>
+          </div>
+          <div>
+            <input type="radio" id="cat-temperature" name="categorie" value="temperature">
+            <label for="cat-temperature">Température</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="champ">
+        <label for="valeur">Valeur</label>
+        <input type="text" id="valeur" name="valeur" inputmode="decimal" autocomplete="off" placeholder="Ex. 12 ou 12,5">
+      </div>
+
+      <div class="unites">
+        <div class="champ">
+          <label for="unite-depart">De</label>
+          <select id="unite-depart" name="unite-depart"></select>
+        </div>
+        <button type="button" id="bouton-inverser">Inverser</button>
+        <div class="champ">
+          <label for="unite-arrivee">Vers</label>
+          <select id="unite-arrivee" name="unite-arrivee"></select>
+        </div>
+      </div>
+
+      <p id="message-erreur" role="alert"></p>
+      <p id="resultat" aria-live="polite">Saisissez une valeur.</p>
+    </form>
+  </main>
+
+  <footer class="pied">
+    <p>Résultat arrondi, jusqu'à 6 chiffres après la virgule.</p>
+    <p><a href="../index.html">Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
