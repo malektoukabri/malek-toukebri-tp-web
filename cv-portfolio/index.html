@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Malek Toukebri</title>
+  <meta name="description" content="CV et portfolio de Malek Toukebri, étudiant en e-business à l'ESEN La Manouba.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bandeau">
+    <a class="marque" href="#accueil">Malek Toukebri</a>
+    <nav aria-label="Sections du CV">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="bouton-theme" aria-pressed="false">Mode sombre</button>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <!-- Remplace images/photo.svg par ta photo : voir le README. -->
+      <img src="ee8b5c50-0338-47d8-b21e-e001daed40b5.jpg" alt="Photo de Malek Toukebri" width="280" height="280">
+      <div>
+        <p class="surtitre">Portfolio</p>
+        <h1>Malek Toukebri</h1>
+        <p class="accroche">
+          Étudiant en 2ème année e-business à l'ESEN – Université de la Manouba.
+          Je m'intéresse au web et à la communication digitale : une idée simple
+          doit tenir dans une page claire.
+        </p>
+        <p class="accroche">La Manouba, Tunisie</p>
+      </div>
+    </section>
+
+    <section id="formation" aria-labelledby="titre-formation">
+      <h2 id="titre-formation">Formation</h2>
+      <article>
+        <h3>Licence en e-business</h3>
+        <p class="periode">2025 – 2027 · ESEN, Université de la Manouba</p>
+        <p>2ème année en cours. Cours de programmation web, marketing et économie numérique.</p>
+      </article>
+      <article>
+        <h3>Baccalauréat</h3>
+        <p class="periode">2025</p>
+        <p>Obtention du baccalauréat avant l'entrée à l'ESEN.</p>
+      </article>
+    </section>
+
+    <section id="experiences" aria-labelledby="titre-experiences">
+      <h2 id="titre-experiences">Expériences</h2>
+      <article>
+        <h3>Pages web du cours de programmation</h3>
+        <p class="periode">2026 · Projet universitaire</p>
+        <p>
+          Réalisation de plusieurs mini-sites en HTML, CSS et JavaScript :
+          séparation des fichiers, mise en page responsive et formulaires vérifiés
+          dans le navigateur.
+        </p>
+      </article>
+      <article>
+        <h3>Présentation d'un service en ligne</h3>
+        <p class="periode">2025 · Travail de groupe</p>
+        <p>
+          Préparation d'une présentation : public visé, message court et support
+          visuel. Travail sur la clarté plus que sur la quantité de texte.
+        </p>
+      </article>
+    </section>
+
+    <section id="competences" aria-labelledby="titre-competences">
+      <h2 id="titre-competences">Compétences</h2>
+      <ul class="liste-competences">
+        <li>
+          <div class="entete-competence">
+            <span>HTML</span>
+            <span>85 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="85"></span>
+          </div>
+        </li>
+        <li>
+          <div class="entete-competence">
+            <span>CSS</span>
+            <span>75 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="75"></span>
+          </div>
+        </li>
+        <li>
+          <div class="entete-competence">
+            <span>JavaScript</span>
+            <span>70 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="70"></span>
+          </div>
+        </li>
+        <li>
+          <div class="entete-competence">
+            <span>Communication</span>
+            <span>80 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="80"></span>
+          </div>
+        </li>
+        <li>
+          <div class="entete-competence">
+            <span>Anglais</span>
+            <span>65 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="65"></span>
+          </div>
+        </li>
+        <li>
+          <div class="entete-competence">
+            <span>Tableur</span>
+            <span>75 %</span>
+          </div>
+          <div class="barre" aria-hidden="true">
+            <span class="remplissage" data-niveau="75"></span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projets" aria-labelledby="titre-projets">
+      <h2 id="titre-projets">Projets</h2>
+      <div class="grille-projets">
+        <article>
+          <h3>Le Jardin de la Manouba</h3>
+          <p>Site vitrine d'un restaurant : carte en grille, menu mobile et réservation.</p>
+          <a href="../restaurant/index.html">Voir le site</a>
+        </article>
+        <article>
+          <h3>To-do list</h3>
+          <p>Ajout, filtre et sauvegarde des tâches dans le navigateur.</p>
+          <a href="../todo-list/index.html">Ouvrir l'application</a>
+        </article>
+        <article>
+          <h3>Convertisseur</h3>
+          <p>Longueur, masse et température, avec inversion des unités.</p>
+          <a href="../convertisseur/index.html">Ouvrir le convertisseur</a>
+        </article>
+        <article>
+          <h3>Pierre, feuille, ciseaux</h3>
+          <p>Jeu contre l'ordinateur, scores et historique des manches.</p>
+          <a href="../pierre-feuille-ciseaux/index.html">Jouer</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Contact</h2>
+      <p>Remplace ces coordonnées par les tiennes avant la remise.</p>
+      <ul class="coordonnees">
+        <li>E-mail : <a href="mailto:malek.toukabri@esen.tn">malek.toukebri@esen.tn</a></li>
+        <li>Téléphone : <a href="tel:+21629115868">+21629115868</a></li>
+      </ul>
+
+      <form id="formulaire-contact" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Envoyer</button>
+        <p id="message-formulaire" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <button type="button" id="bouton-haut" hidden>Haut de page</button>
+
+  <footer class="pied">
+    <p>Malek Toukebri · 2ème année e-business · ESEN La Manouba</p>
+    <p><a href="../index.html">Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
